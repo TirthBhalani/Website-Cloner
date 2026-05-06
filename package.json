@@ -1,0 +1,16 @@
+{
+  "name": "ai-cli-agent",
+  "version": "1.0.0",
+  "description": "AI Agent CLI Tool for cloning websites",
+  "main": "agent.js",
+  "type": "module",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "axios": "^1.16.0",
+    "dotenv": "^16.6.1",
+    "openai": "^4.104.0"
+  }
+}
